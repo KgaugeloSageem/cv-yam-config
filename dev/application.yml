@@ -1,0 +1,4 @@
+showBanner: true
+minSupportedVersion: 52
+homeTitle: "Welcome Dev!"
+enableDarkTheme: false
