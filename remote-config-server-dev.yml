@@ -1,0 +1,7 @@
+feature:
+  enableAiCV: true
+  enableNewUI: true
+
+api:
+  baseUrl: "https://dev.api.cvyam.co.za"
+  retryCount: 2
